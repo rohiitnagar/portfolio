@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-💼 Backend Software Engineer with **2.6+ years of experience** building scalable applications.
+💼 Backend Software Engineer with **3+ years of experience** building scalable applications.
 
 🔹 Java & Spring Boot Developer  
 🔹 REST API Design & Development  
